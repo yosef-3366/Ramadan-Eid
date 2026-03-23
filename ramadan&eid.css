@@ -1,0 +1,16 @@
+.color1{
+    background-color: white;
+}
+.background1{
+    background-image: url(ramadan.jpg);
+}
+.text{
+    color: white;
+}
+.background2{
+    background-image: url(eid.jpg);
+    background-size: cover;
+}
+.background3{
+    background-size: cover;
+}
